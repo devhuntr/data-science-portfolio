@@ -1,0 +1,25 @@
+﻿---
+title: Projects
+---
+
+## Flow State {#flow-state}
+
+[DR Heating and Plumbing · June 2026 – Present]{.eyebrow}
+
+### Coordinating work from contract award to completion
+
+I interviewed employees about where project information got lost and which tasks took up meeting time. I used those interviews to set priorities and plan the roadmap for an internal operations platform.
+
+The changes helped reduce internal miscommunication errors by **more than 60%**. Employees saved an estimated **3–5 hours each** on manual work and meetings.
+
+The roadmap includes role-specific AI agents to help employees find project information and handle repetitive tasks.
+
+## iRegister {#iregister}
+
+[BYU–Idaho team project · December 2025 – January 2026]{.eyebrow}
+
+### Making class registration faster
+
+Students spent an average of an hour registering for classes. I translated their scheduling needs into requirements and led three engineers through development, testing, documentation, and deployment on AWS.
+
+We tested the application with students. Average registration time fell **from 60 minutes to 10 minutes**, an 83% reduction.

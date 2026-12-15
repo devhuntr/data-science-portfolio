@@ -1,89 +1,53 @@
+﻿---
+title: Résumé
+subtitle: Hunter Anderson
+toc: true
 ---
-layout: cv
-title: Isaac Newtons's CV
----
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
+## Professional summary
 
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+I’m a Software Engineering student with experience taking internal tools from employee interviews through testing and delivery. I use feedback and data to prioritize features and build AI-assisted workflows.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+### Brigham Young University–Idaho
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+**B.S. in Software Engineering** · Expected April 2028  
+Minor in Cloud Technologies · GPA 4.0
 
-- Sizar
+Coursework includes Software Design, Data Science, SQL, Cloud Foundations, and DevOps.
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Work experience
 
-- Fellow
+### AI Software Engineer Intern
 
+**DR Heating and Plumbing** · June 2026 – Present
 
+- Automated bid spreadsheets, project documentation, and email workflows, saving approximately 15 hours per week.
+- Build supplier and scheduler follow-up tools with JavaScript and Google Apps Script that retrieve spreadsheet data and validate results.
+- Work with stakeholders to define requirements and demonstrate prototypes. Use Claude Code, Cursor, and Codex to test improvements.
 
-## Awards
+### Founder & Freelance Software Developer
 
-`2012`
-President, *Royal Society*, London, UK
+**Self-employed** · July 2025 – Present
 
-Associate, *French Academy of Science*, Paris, France
+- Delivered custom websites and applications to five paying clients in business, healthcare, and the nonprofit sector.
+- Gather requirements, define scope, and coordinate development, testing, and delivery with other developers.
 
+## Technical skills
 
+**Engineering** — Python, JavaScript, TypeScript, REST APIs, Git, GitHub, software testing, technical documentation
 
-## Publications
+**Data and cloud** — SQL, Excel, pandas, data analysis and transformation, AWS, Docker, Terraform
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+**AI and automation** — Claude Code, OpenAI, Cursor, Codex, LLM workflows, Google Apps Script
 
-### Journals
+**Product management** — Roadmaps, user interviews, requirements, feature prioritization, stakeholder communication, Agile, Jira, Trello
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+## Selected projects
 
-`1669`
-Lectiones opticæ.
+[**Flow State**](projects.qmd#flow-state) · June 2026 – Present  
+Led product planning for an operations platform that helped reduce miscommunication errors by over 60%.
 
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+[**iRegister**](projects.qmd#iregister) · December 2025 – January 2026  
+Led three engineers in building and deploying a scheduling application that reduced average registration time by 83%.

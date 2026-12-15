@@ -1,10 +1,38 @@
----
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+﻿---
+pagetitle: Software engineering and data science
+page-layout: full
 ---
 
-# Title 1 Header
-## Title 2 Header
+::: {.intro}
+[Software engineering · BYU–Idaho]{.eyebrow}
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+# Hunter Anderson
+
+I build software that gives people time back.
+
+::: {.bio}
+I’m a Software Engineering student at BYU–Idaho with a minor in Cloud Technologies. My interests span artificial intelligence, data science, product management, and software development.
+
+I start by asking people where they lose time. Then I build and test tools with them, from a class scheduler for students to automated bid spreadsheets for a heating and plumbing company.
+:::
+
+[View projects →](projects.qmd){.btn .btn-primary} [Read my résumé](resume.qmd){.btn .btn-outline-secondary}
+:::
+
+::: {.results}
+::: {}
+[15 hours]{.metric}
+
+Estimated time saved each week through workflow automation
+:::
+::: {}
+[60 → 10 min]{.metric}
+
+Average class registration time before and after iRegister
+:::
+::: {}
+[5 clients]{.metric}
+
+Custom web projects across business, healthcare, and nonprofit sectors
+:::
+:::

@@ -1,1 +1,28 @@
-/* css styles */
+﻿body {
+  --accent: #07665f;
+  --rule: #cadbd9;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.65;
+}
+body.quarto-dark { --accent: #77e5cc; --rule: #455956; }
+.navbar { background: #11283d; padding-block: .85rem; }
+.navbar-brand, h1, h2, h3 { font-weight: 650; letter-spacing: -.035em; }
+main a:not(.btn), .nav-footer a { color: var(--accent); }
+.intro, .results { max-width: 1040px; margin-inline: auto; }
+.intro { padding: clamp(2rem, 6vw, 5rem) 0 3rem; }
+.eyebrow { color: var(--accent); font-size: .8rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.intro h1 { font-size: clamp(2.6rem, 7vw, 5.6rem); letter-spacing: -.06em; margin: .1em 0; }
+.intro h1 + p { font-size: clamp(1.25rem, 3vw, 1.8rem); }
+.bio { max-width: 67ch; margin: 1.5rem 0; }
+.btn { padding: .65rem 1rem; margin: .35rem .45rem .35rem 0; }
+.btn-primary { background: #07665f; border-color: #07665f; color: white; }
+.btn-outline-secondary { color: inherit; border-color: var(--accent); }
+.results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 2rem 0; border-top: 1px solid var(--rule); }
+.metric { font-size: 2rem; font-weight: 650; color: var(--accent); line-height: 1.1; }
+.results p { margin-bottom: .4rem; }
+h2 { margin-top: 2rem; border-color: var(--rule); }
+h3 { font-size: 1.25rem; }
+@media (max-width: 720px) {
+  .results { grid-template-columns: 1fr; gap: 1.2rem; }
+  .navbar-brand { font-size: 1rem; }
+}
